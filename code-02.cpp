@@ -2,6 +2,6 @@
 using namespace std;
 
 int main(){
-    cout << "Hello git in C++" << endl;
+    cout << "Hello git in C++ " << endl;
     return 0;
 }
