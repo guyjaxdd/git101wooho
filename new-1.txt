@@ -1,3 +1,5 @@
 create new file new-1.txt 
 test
 3rd 
+create 1 new file new-1.txt :D
+test for conflict
