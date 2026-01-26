@@ -1,1 +1,2 @@
-create new file new-1.txt :D
+create 1 new file new-1.txt :D
+test for conflict
